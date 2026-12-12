@@ -25,7 +25,7 @@ Cambiare anche il colore di sfondo e Aggiungere un'ombra blu
 
 Mostra "65%" in bianco dentro la barra di progresso, allineato a destra
 
-8-9. 🧭 Migliorie alla navigazione
+✅ 8-9. 🧭 Migliorie alla navigazione
 
 Aggiungere effetto hover sui link di navigazione (sfondo più scuro e testo blu)
 Il primo link della navigazione deve apparire sempre "attivo" (come se fosse la pagina corrente)

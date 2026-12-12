@@ -40,3 +40,13 @@ select:focus {
     top: -5.4px;
     font-size: small;
 }
+
+a:first-child {
+    color: blue;
+    background-color: #36454F;
+}
+
+a:hover {
+    color: blue;
+    background-color: #36454F;
+}
