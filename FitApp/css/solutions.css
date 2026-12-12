@@ -12,4 +12,11 @@
 .exercise-item:nth-child(1),
 .exercise-item:nth-child(4) {
     border-left: 5px solid green;
+    background: rgb(216, 253, 216)
+}
+
+input:focus,
+select:focus {
+    box-shadow: 0 5px 15px rgb(8, 0, 113);
+    outline: 2px solid #2563eb;
 }

@@ -12,7 +12,7 @@ Aggiungere un bordo arancione a sinistra (5px) e Cambiare lo sfondo in un giallo
 
 Il primo e ultimo esercizio nella lista devono avere il bordo sinistro verde e sfondo verde molto chiaro
 
-4-5. 🎯 Focus sui campi input
+✅ 4-5. 🎯 Focus sui campi input
 
 Quando un campo input o select riceve il focus, deve avere bordo blu e ombra blu
 
