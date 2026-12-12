@@ -8,7 +8,7 @@ Quando si passa il mouse sopra una qualsiasi carta statistiche, deve sollevarsi 
 
 Aggiungere un bordo arancione a sinistra (5px) e Cambiare lo sfondo in un giallo molto chiaro al secondo workout plan (Forza e Resistenza)
 
-3. 🟢 Bordi verdi per primo e ultimo esercizio
+✅ 3. 🟢 Bordi verdi per primo e ultimo esercizio
 
 Il primo e ultimo esercizio nella lista devono avere il bordo sinistro verde e sfondo verde molto chiaro
 
