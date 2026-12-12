@@ -36,7 +36,7 @@ Il primo link della navigazione deve apparire sempre "attivo" (come se fosse la 
 
 Cambiare lo sfondo della terza carta statistiche (minuti di allenamento) con un gradiente blu-viola (non è necessario che sia identica allo screenshot di soluzione) e testo bianco
 
-11. ⚡ Icona fulmine negli esercizi pari
+✅ 11. ⚡ Icona fulmine negli esercizi pari
 
 Aggiungere l'emoji "⚡" all'inizio del nome degli esercizi in posizione pari (2° e 4°)
 

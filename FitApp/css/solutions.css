@@ -59,3 +59,14 @@ a:hover {
 .stats-grid:last-child>div {
     color: #ffffff;
 }
+
+.exercise-name::before {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 1rem;
+}
+
+.exercise-item:nth-child(2) .exercise-name::before,
+.exercise-item:nth-child(4) .exercise-name::before {
+    content: "⚡";
+}
