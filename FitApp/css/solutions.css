@@ -3,3 +3,8 @@
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease-in-out;
 }
+
+.workout-plan:nth-child(3) {
+    border-left: 5px solid orange;
+    background: rgb(255, 236, 200)
+}

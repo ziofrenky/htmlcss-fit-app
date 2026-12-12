@@ -1,10 +1,10 @@
 ### RICHIESTE DA COMPLETARE:
 
-1. ✨ Effetto hover sulle stat cards
+✅ 1. ✨ Effetto hover sulle stat cards
 
-Quando si passa il mouse sopra una qualsiasi carta statistiche, deve sollevarsi di 5px e aumentare l'ombra
+Quando si passa il mouse sopra una qualsiasi carta statistiche, deve sollevarsi di 5px e aumentare l'ombra 
 
-2. 📌 Evidenziare il secondo piano allenamento
+✅ 2. 📌 Evidenziare il secondo piano allenamento
 
 Aggiungere un bordo arancione a sinistra (5px) e Cambiare lo sfondo in un giallo molto chiaro al secondo workout plan (Forza e Resistenza)
 
