@@ -50,3 +50,12 @@ a:hover {
     color: blue;
     background-color: #36454F;
 }
+
+.stats-grid:last-child {
+    background: linear-gradient(135deg, #2a1ad8 0%, #8a2be2 100%);
+}
+
+.stats-grid:last-child>span,
+.stats-grid:last-child>div {
+    color: #ffffff;
+}

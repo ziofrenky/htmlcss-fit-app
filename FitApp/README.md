@@ -32,7 +32,7 @@ Il primo link della navigazione deve apparire sempre "attivo" (come se fosse la 
 
 ## Ultra bonus: richiedono ::before e ::after
 
-10. 🌟 Evidenziare la terza stat card
+✅ 10. 🌟 Evidenziare la terza stat card
 
 Cambiare lo sfondo della terza carta statistiche (minuti di allenamento) con un gradiente blu-viola (non è necessario che sia identica allo screenshot di soluzione) e testo bianco
 
