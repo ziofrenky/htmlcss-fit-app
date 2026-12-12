@@ -16,7 +16,7 @@ Il primo e ultimo esercizio nella lista devono avere il bordo sinistro verde e s
 
 Quando un campo input o select riceve il focus, deve avere bordo blu e ombra blu
 
-6. 🔘 Miglioramenti al button
+✅ 6. 🔘 Miglioramenti al button
 
 Il button "Salva Obiettivi" deve sollevarsi di 2px quando ci passi sopra il mouse
 Cambiare anche il colore di sfondo e Aggiungere un'ombra blu

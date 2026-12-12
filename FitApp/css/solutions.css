@@ -20,3 +20,10 @@ select:focus {
     box-shadow: 0 5px 15px rgb(8, 0, 113);
     outline: 2px solid #2563eb;
 }
+
+.save-btn:hover {
+    transform: translate(0, -2px);
+    background-color: lightskyblue;
+    box-shadow: 0 5px 15px rgb(8, 0, 113);
+    transition: transform 0.3s ease-in-out;
+}
