@@ -21,7 +21,7 @@ Quando un campo input o select riceve il focus, deve avere bordo blu e ombra blu
 Il button "Salva Obiettivi" deve sollevarsi di 2px quando ci passi sopra il mouse
 Cambiare anche il colore di sfondo e Aggiungere un'ombra blu
 
-7. 📊 Percentuale nella barra di progresso
+✅ 7. 📊 Percentuale nella barra di progresso
 
 Mostra "65%" in bianco dentro la barra di progresso, allineato a destra
 

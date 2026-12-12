@@ -27,3 +27,16 @@ select:focus {
     box-shadow: 0 5px 15px rgb(8, 0, 113);
     transition: transform 0.3s ease-in-out;
 }
+
+.progress-fill {
+    position: relative;
+}
+
+.progress-fill::after {
+    content: "65%";
+    color: #ffffff;
+    position: absolute;
+    right: 2px;
+    top: -5.4px;
+    font-size: small;
+}
