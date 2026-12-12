@@ -9,8 +9,8 @@
     background: rgb(255, 236, 200)
 }
 
-.exercise-item:nth-child(1),
-.exercise-item:nth-child(4) {
+.exercise-item:first-child,
+.exercise-item:last-child {
     border-left: 5px solid green;
     background: rgb(216, 253, 216)
 }
